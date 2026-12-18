@@ -20,6 +20,7 @@ The following MATLAB functions are required by the main scripts.
 | File | Description |
 |---|---|
 | `fun_dP_mn.m` | Computes the derivative of the associated Legendre polynomials. |
+| `fun_parameters.m` | Constitutive parameters of the sphere. |
 | `fun_Fsmn_Gsmn.m` | Computes the angle-dependent functions. |
 | `fun_P_mn.m` | Computes the associated Legendre polynomials. |
 | `fun_Zetan.m` | Computes the function \(\zeta_n(x) = \frac{1}{x}\frac{d}{dx}[xz_n(x)]\), where \(z_n(x)\) is a spherical Bessel function. |
