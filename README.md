@@ -1,4 +1,4 @@
-# Scattering-of-de-dBM-wave-packet-by-an-isotropic-dielectric-sphere
+# Scattering of dBM wave packet by an isotropic dielectric sphere
 # Electromagnetic Scattering by a Sphere
 
 This repository contains MATLAB code for computing the electric and magnetic fields of electromagnetic waves scattered by a sphere, as well as the corresponding scattering, absorption, and extinction energy efficiencies.
